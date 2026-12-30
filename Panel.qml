@@ -47,6 +47,7 @@ Panel {
   property bool passRevealed: false
 
   property string sessionId: ""
+  readonly property int maxReply: 4000000
   property bool busy: false
   property string pendingWriteText: ""
 
@@ -136,8 +137,23 @@ Panel {
     var auth = Model.basicAuth(config.username, config.password)
     if (auth !== "") xhr.setRequestHeader("Authorization", auth)
     if (sessionId !== "") xhr.setRequestHeader("X-Transmission-Session-Id", sessionId)
+    var finished = false
     xhr.onreadystatechange = function() {
+      if (finished) return
+      // Checked while the reply is still arriving, so an oversized one is cut
+      // off instead of being buffered whole in the shell.
+      if ((xhr.readyState === XMLHttpRequest.HEADERS_RECEIVED
+            && Number(xhr.getResponseHeader("Content-Length")) > maxReply)
+          || (xhr.readyState === XMLHttpRequest.LOADING && xhr.responseText.length > maxReply)) {
+        finished = true
+        var code = xhr.status
+        // Aborting from inside this callback can crash Qt, so do it just after.
+        Qt.callLater(function() { xhr.abort() })
+        done(code, "")
+        return
+      }
       if (xhr.readyState !== XMLHttpRequest.DONE) return
+      finished = true
       if (xhr.status === 409 && !retried) {
         // Transmission hands out its session id on the first, refused request.
         var id = xhr.getResponseHeader("X-Transmission-Session-Id") || ""
@@ -148,7 +164,7 @@ Panel {
         }
       }
       var text = String(xhr.responseText || "")
-      done(xhr.status, text.length > 4000000 ? "" : text)
+      done(xhr.status, text.length > maxReply ? "" : text)
     }
     xhr.send(JSON.stringify(body))
   }

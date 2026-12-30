@@ -2,7 +2,7 @@
   "schemaVersion": 1,
   "id": "geroe.omission",
   "name": "Omission",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": "georg",
   "license": "MIT",
   "description": "Omission: the Omarchy Transmission widget. Active downloads and total down/up speed of a Transmission server, local or on another host.",
