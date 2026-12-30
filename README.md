@@ -3,7 +3,7 @@
 A [Transmission](https://transmissionbt.com/) widget for the [Omarchy](https://omarchy.org/) bar. It talks to a Transmission server on this machine or on another host.
 
 <p>
-  <img src="docs/panel.png" alt="The bar widget with total speeds, and the panel below it with the server address, download and upload speed, and no active downloads" width="420">
+  <img src="preview.png" alt="The bar widget with total speeds, and the panel below it with the server address, download and upload speed, and no active downloads" width="420">
 </p>
 
 ## What it shows
@@ -88,7 +88,7 @@ Removing the plugin keeps your saved login. To delete it too:
 | `Panel.qml` | Bar widget, panel and settings |
 | `Model.js` | URL, login, parsing and formatting helpers |
 | `i18n/*.json` | Interface text, one file per language |
-| `docs/` | Screenshots used in this README |
+| `preview.png`, `docs/` | Screenshots used in this README and the plugin marketplace |
 
 ## License
 
