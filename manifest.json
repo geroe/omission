@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "geroe.omission",
+  "name": "Omission",
+  "version": "1.0.0",
+  "author": "georg",
+  "license": "MIT",
+  "description": "Omission: the Omarchy Transmission widget. Active downloads and total down/up speed of a Transmission server, local or on another host.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "Panel.qml"
+  },
+  "barWidget": {
+    "displayName": "Omission",
+    "description": "Total download and upload speed in the bar, active downloads in a panel, server settings.",
+    "category": "Info",
+    "allowMultiple": false,
+    "defaultSection": "right"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Transmission",
+  "download": "Download",
+  "upload": "Upload",
+  "openServer": "Im Browser öffnen",
+  "tooltip": "Transmission",
+  "downloads": {
+    "one": "%1 aktiver Download",
+    "other": "%1 aktive Downloads"
+  },
+  "more": "+%1 weitere",
+  "nothingRunning": "Keine aktiven Downloads",
+  "queued": "In Warteschlange",
+  "eta": "noch %1",
+  "settings": "Einstellungen",
+  "back": "Zurück",
+  "server": "Server",
+  "serverHint": "http://host:9091",
+  "username": "Benutzername",
+  "password": "Passwort",
+  "show": "Anzeigen",
+  "hide": "Verbergen",
+  "save": "Speichern",
+  "saved": "Gespeichert",
+  "connecting": "Verbinden…",
+  "connected": "Verbunden",
+  "unreachable": "Server nicht erreichbar",
+  "badLogin": "Benutzername oder Passwort falsch",
+  "badUrl": "Gib eine Serveradresse ein, die mit http:// oder https:// beginnt",
+  "error": "Der Server hat mit einem Fehler geantwortet",
+  "notConfigured": "Trage deinen Server in den Einstellungen ein"
+}

@@ -1,0 +1,32 @@
+{
+  "title": "Transmission",
+  "download": "डाउनलोड",
+  "upload": "अपलोड",
+  "openServer": "ब्राउज़र में खोलें",
+  "tooltip": "Transmission",
+  "downloads": {
+    "one": "%1 सक्रिय डाउनलोड",
+    "other": "%1 सक्रिय डाउनलोड"
+  },
+  "more": "+%1 और",
+  "nothingRunning": "कोई सक्रिय डाउनलोड नहीं",
+  "queued": "कतार में",
+  "eta": "%1 शेष",
+  "settings": "सेटिंग्स",
+  "back": "वापस",
+  "server": "सर्वर",
+  "serverHint": "http://host:9091",
+  "username": "उपयोगकर्ता नाम",
+  "password": "पासवर्ड",
+  "show": "दिखाएँ",
+  "hide": "छिपाएँ",
+  "save": "सहेजें",
+  "saved": "सहेजा गया",
+  "connecting": "कनेक्ट हो रहा है…",
+  "connected": "कनेक्ट हो गया",
+  "unreachable": "सर्वर तक नहीं पहुँचा जा सका",
+  "badLogin": "गलत उपयोगकर्ता नाम या पासवर्ड",
+  "badUrl": "http:// या https:// से शुरू होने वाला सर्वर पता लिखें",
+  "error": "सर्वर ने त्रुटि के साथ जवाब दिया",
+  "notConfigured": "सेटिंग्स में अपना सर्वर जोड़ें"
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Transmission",
+  "download": "下载",
+  "upload": "上传",
+  "openServer": "在浏览器中打开",
+  "tooltip": "Transmission",
+  "downloads": {
+    "other": "%1 个活动下载"
+  },
+  "more": "还有 %1 个",
+  "nothingRunning": "没有活动下载",
+  "queued": "排队中",
+  "eta": "剩余 %1",
+  "settings": "设置",
+  "back": "返回",
+  "server": "服务器",
+  "serverHint": "http://host:9091",
+  "username": "用户名",
+  "password": "密码",
+  "show": "显示",
+  "hide": "隐藏",
+  "save": "保存",
+  "saved": "已保存",
+  "connecting": "正在连接…",
+  "connected": "已连接",
+  "unreachable": "无法连接服务器",
+  "badLogin": "用户名或密码错误",
+  "badUrl": "请输入以 http:// 或 https:// 开头的服务器地址",
+  "error": "服务器返回了错误",
+  "notConfigured": "请在设置中添加服务器"
+}

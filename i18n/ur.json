@@ -1,0 +1,32 @@
+{
+  "title": "Transmission",
+  "download": "ڈاؤن لوڈ",
+  "upload": "اپ لوڈ",
+  "openServer": "براؤزر میں کھولیں",
+  "tooltip": "Transmission",
+  "downloads": {
+    "one": "%1 فعال ڈاؤن لوڈ",
+    "other": "%1 فعال ڈاؤن لوڈز"
+  },
+  "more": "+%1 مزید",
+  "nothingRunning": "کوئی فعال ڈاؤن لوڈ نہیں",
+  "queued": "قطار میں",
+  "eta": "%1 باقی",
+  "settings": "ترتیبات",
+  "back": "واپس",
+  "server": "سرور",
+  "serverHint": "http://host:9091",
+  "username": "صارف نام",
+  "password": "پاس ورڈ",
+  "show": "دکھائیں",
+  "hide": "چھپائیں",
+  "save": "محفوظ کریں",
+  "saved": "محفوظ ہو گیا",
+  "connecting": "منسلک ہو رہا ہے…",
+  "connected": "منسلک",
+  "unreachable": "سرور تک رسائی نہیں ہو سکی",
+  "badLogin": "غلط صارف نام یا پاس ورڈ",
+  "badUrl": "http:// یا https:// سے شروع ہونے والا سرور پتہ درج کریں",
+  "error": "سرور نے خرابی کے ساتھ جواب دیا",
+  "notConfigured": "ترتیبات میں اپنا سرور شامل کریں"
+}

@@ -1,0 +1,31 @@
+{
+  "title": "Transmission",
+  "download": "Tải xuống",
+  "upload": "Tải lên",
+  "openServer": "Mở trong trình duyệt",
+  "tooltip": "Transmission",
+  "downloads": {
+    "other": "%1 lượt tải đang chạy"
+  },
+  "more": "+%1 mục khác",
+  "nothingRunning": "Không có lượt tải nào đang chạy",
+  "queued": "Đang chờ",
+  "eta": "còn %1",
+  "settings": "Cài đặt",
+  "back": "Quay lại",
+  "server": "Máy chủ",
+  "serverHint": "http://host:9091",
+  "username": "Tên người dùng",
+  "password": "Mật khẩu",
+  "show": "Hiện",
+  "hide": "Ẩn",
+  "save": "Lưu",
+  "saved": "Đã lưu",
+  "connecting": "Đang kết nối…",
+  "connected": "Đã kết nối",
+  "unreachable": "Không thể kết nối tới máy chủ",
+  "badLogin": "Sai tên người dùng hoặc mật khẩu",
+  "badUrl": "Nhập địa chỉ máy chủ bắt đầu bằng http:// hoặc https://",
+  "error": "Máy chủ trả về lỗi",
+  "notConfigured": "Thêm máy chủ của bạn trong cài đặt"
+}

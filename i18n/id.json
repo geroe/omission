@@ -1,0 +1,31 @@
+{
+  "title": "Transmission",
+  "download": "Unduh",
+  "upload": "Unggah",
+  "openServer": "Buka di peramban",
+  "tooltip": "Transmission",
+  "downloads": {
+    "other": "%1 unduhan aktif"
+  },
+  "more": "+%1 lagi",
+  "nothingRunning": "Tidak ada unduhan aktif",
+  "queued": "Dalam antrean",
+  "eta": "sisa %1",
+  "settings": "Pengaturan",
+  "back": "Kembali",
+  "server": "Server",
+  "serverHint": "http://host:9091",
+  "username": "Nama pengguna",
+  "password": "Kata sandi",
+  "show": "Tampilkan",
+  "hide": "Sembunyikan",
+  "save": "Simpan",
+  "saved": "Tersimpan",
+  "connecting": "Menghubungkan…",
+  "connected": "Terhubung",
+  "unreachable": "Server tidak dapat dijangkau",
+  "badLogin": "Nama pengguna atau kata sandi salah",
+  "badUrl": "Masukkan alamat server yang diawali http:// atau https://",
+  "error": "Server membalas dengan kesalahan",
+  "notConfigured": "Tambahkan server Anda di pengaturan"
+}

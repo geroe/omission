@@ -1,0 +1,31 @@
+{
+  "title": "Transmission",
+  "download": "ダウンロード",
+  "upload": "アップロード",
+  "openServer": "ブラウザーで開く",
+  "tooltip": "Transmission",
+  "downloads": {
+    "other": "ダウンロード中 %1 件"
+  },
+  "more": "他 %1 件",
+  "nothingRunning": "ダウンロード中の項目はありません",
+  "queued": "待機中",
+  "eta": "残り %1",
+  "settings": "設定",
+  "back": "戻る",
+  "server": "サーバー",
+  "serverHint": "http://host:9091",
+  "username": "ユーザー名",
+  "password": "パスワード",
+  "show": "表示",
+  "hide": "隠す",
+  "save": "保存",
+  "saved": "保存しました",
+  "connecting": "接続中…",
+  "connected": "接続しました",
+  "unreachable": "サーバーに接続できません",
+  "badLogin": "ユーザー名またはパスワードが違います",
+  "badUrl": "http:// または https:// で始まるサーバーアドレスを入力してください",
+  "error": "サーバーがエラーを返しました",
+  "notConfigured": "設定でサーバーを追加してください"
+}

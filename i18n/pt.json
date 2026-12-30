@@ -1,0 +1,33 @@
+{
+  "title": "Transmission",
+  "download": "Transferência",
+  "upload": "Envio",
+  "openServer": "Abrir no navegador",
+  "tooltip": "Transmission",
+  "downloads": {
+    "one": "%1 transferência ativa",
+    "many": "%1 de transferências ativas",
+    "other": "%1 transferências ativas"
+  },
+  "more": "+%1",
+  "nothingRunning": "Sem transferências ativas",
+  "queued": "Em fila",
+  "eta": "faltam %1",
+  "settings": "Definições",
+  "back": "Voltar",
+  "server": "Servidor",
+  "serverHint": "http://host:9091",
+  "username": "Nome de utilizador",
+  "password": "Palavra-passe",
+  "show": "Mostrar",
+  "hide": "Ocultar",
+  "save": "Guardar",
+  "saved": "Guardado",
+  "connecting": "A ligar…",
+  "connected": "Ligado",
+  "unreachable": "Não é possível contactar o servidor",
+  "badLogin": "Nome de utilizador ou palavra-passe incorretos",
+  "badUrl": "Introduza um endereço começado por http:// ou https://",
+  "error": "O servidor respondeu com um erro",
+  "notConfigured": "Adicione o seu servidor nas definições"
+}

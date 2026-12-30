@@ -1,0 +1,32 @@
+{
+  "title": "Transmission",
+  "download": "İndirme",
+  "upload": "Gönderme",
+  "openServer": "Tarayıcıda aç",
+  "tooltip": "Transmission",
+  "downloads": {
+    "one": "%1 etkin indirme",
+    "other": "%1 etkin indirme"
+  },
+  "more": "+%1 tane daha",
+  "nothingRunning": "Etkin indirme yok",
+  "queued": "Sırada",
+  "eta": "%1 kaldı",
+  "settings": "Ayarlar",
+  "back": "Geri",
+  "server": "Sunucu",
+  "serverHint": "http://host:9091",
+  "username": "Kullanıcı adı",
+  "password": "Parola",
+  "show": "Göster",
+  "hide": "Gizle",
+  "save": "Kaydet",
+  "saved": "Kaydedildi",
+  "connecting": "Bağlanılıyor…",
+  "connected": "Bağlandı",
+  "unreachable": "Sunucuya ulaşılamıyor",
+  "badLogin": "Kullanıcı adı veya parola yanlış",
+  "badUrl": "http:// veya https:// ile başlayan bir sunucu adresi girin",
+  "error": "Sunucu bir hatayla yanıt verdi",
+  "notConfigured": "Ayarlardan sunucunuzu ekleyin"
+}
