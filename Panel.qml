@@ -22,7 +22,7 @@ Panel {
   readonly property string glyphCog: "\u{F0493}"
   readonly property string glyphAlert: "\u{F0028}"
 
-  readonly property string configDir: Quickshell.env("HOME") + "/.local/state/omarchy/transmission"
+  readonly property string configDir: Quickshell.env("HOME") + "/.local/state/omarchy/omission"
   readonly property string configName: "config.json"
 
   // Saved server settings. The login sits beside the address in one 0600 file

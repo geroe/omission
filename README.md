@@ -62,7 +62,7 @@ The address can be given as `nas:9091`, `http://nas:9091` or `https://example.co
 
 ## Your login
 
-The address, username and password are stored as plain text in `~/.local/state/omarchy/transmission/config.json`, readable only by your user (mode 0600). They are never written to the plugin folder or `shell.json`.
+The address, username and password are stored as plain text in `~/.local/state/omarchy/omission/config.json`, readable only by your user (mode 0600). They are never written to the plugin folder or `shell.json`.
 
 Over `http://` the login is sent unencrypted. Use `https://` or a VPN if the server is outside a network you trust.
 
@@ -73,7 +73,7 @@ Over `http://` the login is sent unencrypted. Use `https://` or a VPN if the ser
 
 Removing the plugin keeps your saved login. To delete it too:
 
-    rm -r ~/.local/state/omarchy/transmission
+    rm -r ~/.local/state/omarchy/omission
 
 ## Development
 
